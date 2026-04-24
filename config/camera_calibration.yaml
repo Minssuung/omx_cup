@@ -1,0 +1,16 @@
+# 카메라 캘리브레이션 설정
+# v4l2 디바이스 매핑:
+#   top:  /dev/video0 (USB 2.0 Camera)
+#   side: /dev/video2 (Innomaker-U20CAM-720P)
+
+cameras:
+  top:
+    device: /dev/video0
+    width: 640
+    height: 480
+    fps: 30
+  side:
+    device: /dev/video2
+    width: 640
+    height: 480
+    fps: 30

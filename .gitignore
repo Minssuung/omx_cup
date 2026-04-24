@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# venv
+venv/
+.venv/
+
+# datasets (parquet, video 등 대용량)
+datasets/cup_stacking_v1/data/
+datasets/cup_stacking_v1/videos/
+datasets/cup_stacking_v1/*.parquet
+
+# model checkpoints (대용량)
+models/baseline_act/checkpoints/
+models/advantage_act/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+.claude/logs/
+
+# temp
+*.tmp
+*.bak
